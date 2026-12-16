@@ -1,0 +1,17 @@
+{
+  "name": "dinachari",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dinachari: one app for the whole day (plan, focus, learn, build, showcase, job hunt)",
+  "scripts": {
+    "build": "node scripts/build-www.js",
+    "android:sync": "npm run build && npx cap sync android"
+  },
+  "dependencies": {
+    "@capacitor/android": "^7.0.0",
+    "@capacitor/core": "^7.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^7.0.0"
+  }
+}
