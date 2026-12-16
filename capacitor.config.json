@@ -1,0 +1,6 @@
+{
+  "appId": "com.bamini.dinachari",
+  "appName": "Dinachari",
+  "webDir": "www",
+  "android": { "allowMixedContent": false }
+}
